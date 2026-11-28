@@ -11,6 +11,10 @@ return {
             expires = 1798278387,
             hwid = nil,
         },
+        ["9FF3-XBDX-FC7C-HN7U"] = {
+            expires = 1798465292,
+            hwid = nil,
+        },
     },
     global = {
     },
