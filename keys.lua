@@ -3,10 +3,6 @@
 
 return {
     keys = {
-        ["Z3KP-ZYNQ-C67D-EX5J"] = {
-            expires = 1795956344,
-            hwid = "340D1A2D-E9F2-4EBA-84DC-1120B6EC2578",
-        },
         ["7VJU-2ZY7-Y7F2-9W48"] = {
             expires = 1796035971,
             hwid = nil,
