@@ -13,7 +13,7 @@ return {
         },
         ["SMHE-KS8L-JZXY-UJA5"] = {
             expires = 1798278387,
-            hwid = nil,
+            hwid = "5D268A82-73E2-4470-A1CD-3E6D0BACB0ED",
         },
     },
     global = {
