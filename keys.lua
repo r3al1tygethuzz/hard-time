@@ -9,7 +9,7 @@ return {
         },
         ["PZ99-NRZ3-UNJY-QWE7"] = {
             expires = 1796008665,
-            hwid = nil,
+            hwid = "A8926199-B0F1-463C-B604-D8C9673CA767",
         },
         ["SMHE-KS8L-JZXY-UJA5"] = {
             expires = 1798278387,
