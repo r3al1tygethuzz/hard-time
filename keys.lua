@@ -11,6 +11,10 @@ return {
             expires = 1796251564,
             hwid = nil,
         },
+        ["8JAY-68ZV-ZE6T-4VRH"] = {
+            expires = 1796259625,
+            hwid = nil,
+        },
         ["SMHE-KS8L-JZXY-UJA5"] = {
             expires = 1798278387,
             hwid = "5D268A82-73E2-4470-A1CD-3E6D0BACB0ED",
