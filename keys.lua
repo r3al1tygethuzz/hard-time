@@ -3,10 +3,6 @@
 
 return {
     keys = {
-        ["JUT4-DJH6-38MU-S7QW"] = {
-            expires = 1796251564,
-            hwid = nil,
-        },
         ["8JAY-68ZV-ZE6T-4VRH"] = {
             expires = 1796259625,
             hwid = "59D4FF24-9E31-4E89-A11A-F92046E49BC3",
