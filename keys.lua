@@ -5,7 +5,7 @@ return {
     keys = {
         ["CEPN-E2TH-4Q9R-H2CL"] = {
             expires = 1796367865,
-            hwid = nil,
+            hwid = "340D1A2D-E9F2-4EBA-84DC-1120B6EC2578",
         },
         ["SMHE-KS8L-JZXY-UJA5"] = {
             expires = 1798278387,
