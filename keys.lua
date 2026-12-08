@@ -3,10 +3,6 @@
 
 return {
     keys = {
-        ["ECXV-NSJS-BKND-DQ4Y"] = {
-            expires = 1796761986,
-            hwid = "36F8AC20-7FAE-478E-9067-AD5BB18B3F9B",
-        },
         ["UPA6-QST4-DJYS-NUTG"] = {
             expires = 1796826553,
             hwid = nil,
